@@ -1,4 +1,4 @@
 ---
-title: Welcome to my blog
+title: Andrew Morgan's tech blog
 ---
 
